@@ -1,3 +1,11 @@
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.h5 filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.pkl filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
 /data/raw/brainTumorDataPublic_1-766.zip filter=lfs diff=lfs merge=lfs -text
 /data/raw/brainTumorDataPublic_1533-2298.zip filter=lfs diff=lfs merge=lfs -text
 /data/raw/brainTumorDataPublic_2299-3064.zip filter=lfs diff=lfs merge=lfs -text
