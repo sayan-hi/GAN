@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Model checkpoints
+*.pth
+*.pt
+*.h5
+*.onnx
+
+# Dataset
+dataset/
+datasets/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
