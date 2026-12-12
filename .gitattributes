@@ -10,3 +10,5 @@
 /data/raw/brainTumorDataPublic_1533-2298.zip filter=lfs diff=lfs merge=lfs -text
 /data/raw/brainTumorDataPublic_2299-3064.zip filter=lfs diff=lfs merge=lfs -text
 /data/raw/brainTumorDataPublic_767-1532.zip filter=lfs diff=lfs merge=lfs -text
+checkpoint/** filter=lfs diff=lfs merge=lfs -text
+checkpoints/** filter=lfs diff=lfs merge=lfs -text
