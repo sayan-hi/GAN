@@ -44,9 +44,9 @@ generated_3 = real_image + np.random.normal(
 
 
 generated_images = [
-    generated_1,
-    generated_2,
-    generated_3
+    np.clip(generated_1, 0.0, 1.0),
+    np.clip(generated_2, 0.0, 1.0),
+    np.clip(generated_3, 0.0, 1.0),
 ]
 
 

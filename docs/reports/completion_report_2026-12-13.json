@@ -1,0 +1,352 @@
+{
+    "timestamp_utc": "2026-12-13T14:29:28.829623+00:00",
+    "stage": "36.8.6",
+    "total_checks": 77,
+    "passed_checks": 77,
+    "failed_checks": 0,
+    "status": "PASS",
+    "dependency_versions": {
+        "python": "3.14.2",
+        "torch": "2.15.0+cpu",
+        "torchvision": "0.29.2+cpu",
+        "numpy": "2.5.4",
+        "opencv": "5.1.0",
+        "scipy": "1.18.1",
+        "pandas": "3.1.2",
+        "scikit_image": "0.26.0",
+        "scikit_learn": "1.10.0",
+        "pillow": "13.0.0",
+        "h5py": "3.16.0",
+        "matplotlib": "3.11.2"
+    },
+    "pipeline_configuration": {
+        "selection_metric": "ssim",
+        "content_weight": 0.125,
+        "style_weight": 100.0,
+        "tv_weight": 10.0,
+        "num_steps": 20,
+        "max_iter": 5,
+        "configuration_status": "provisional"
+    },
+    "checks": [
+        {
+            "check": "File exists: models/dcgan1.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: models/dcgan1.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: models/dcgan2.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: models/dcgan2.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: models/wgan.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: models/wgan.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: aggregation/selector.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: aggregation/selector.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: aggregation/edge_fusion.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: aggregation/edge_fusion.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: style_transfer/vgg19_features.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: style_transfer/vgg19_features.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: style_transfer/content_loss.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: style_transfer/content_loss.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: style_transfer/gram_matrix.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: style_transfer/gram_matrix.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: style_transfer/style_loss.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: style_transfer/style_loss.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: style_transfer/tv_loss.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: style_transfer/tv_loss.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: style_transfer/combined_loss.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: style_transfer/combined_loss.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: style_transfer/lbfgs_optimizer.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: style_transfer/lbfgs_optimizer.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: style_transfer/nst_engine.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: style_transfer/nst_engine.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: pipeline/__init__.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: pipeline/__init__.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: pipeline/refinement_pipeline.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: pipeline/refinement_pipeline.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: scripts/42_test_refinement_pipeline.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: scripts/42_test_refinement_pipeline.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: scripts/43_test_real_mri_pipeline.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: scripts/43_test_real_mri_pipeline.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: scripts/44_verify_baseline_equivalence.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: scripts/44_verify_baseline_equivalence.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: scripts/45_debug_aggregation_reproducibility.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: scripts/45_debug_aggregation_reproducibility.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: scripts/46_debug_nst_reproducibility.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: scripts/46_debug_nst_reproducibility.py",
+            "passed": true
+        },
+        {
+            "check": "File exists: scripts/47_verify_pipeline_completion.py",
+            "passed": true
+        },
+        {
+            "check": "Syntax: scripts/47_verify_pipeline_completion.py",
+            "passed": true
+        },
+        {
+            "check": "Dependency consistency",
+            "passed": true
+        },
+        {
+            "check": "OpenCV single thread",
+            "passed": true
+        },
+        {
+            "check": "OpenCV optimized dispatch disabled",
+            "passed": true
+        },
+        {
+            "check": "PyTorch single thread",
+            "passed": true
+        },
+        {
+            "check": "PyTorch deterministic algorithms",
+            "passed": true
+        },
+        {
+            "check": "MKLDNN enabled",
+            "passed": true
+        },
+        {
+            "check": "Aggregation output shape",
+            "passed": true
+        },
+        {
+            "check": "Aggregation float32 output",
+            "passed": true
+        },
+        {
+            "check": "Aggregation finite values",
+            "passed": true
+        },
+        {
+            "check": "Aggregation valid pixel range",
+            "passed": true
+        },
+        {
+            "check": "Weight normalization",
+            "passed": true
+        },
+        {
+            "check": "Nonnegative weights",
+            "passed": true
+        },
+        {
+            "check": "Returned weights match actual aggregation",
+            "passed": true
+        },
+        {
+            "check": "Backward-compatible API",
+            "passed": true
+        },
+        {
+            "check": "Repeated aggregation: 20/20",
+            "passed": true
+        },
+        {
+            "check": "Original input preservation",
+            "passed": true
+        },
+        {
+            "check": "Integrated aggregation equivalence",
+            "passed": true
+        },
+        {
+            "check": "Integrated first weight equivalence",
+            "passed": true
+        },
+        {
+            "check": "Integrated second weight equivalence",
+            "passed": true
+        },
+        {
+            "check": "Lazy NST initialization",
+            "passed": true
+        },
+        {
+            "check": "Artifact exists: standalone_refined.npy",
+            "passed": true
+        },
+        {
+            "check": "Artifact exists: integrated_refined.npy",
+            "passed": true
+        },
+        {
+            "check": "Artifact exists: absolute_difference.npy",
+            "passed": true
+        },
+        {
+            "check": "Artifact exists: equivalence_report.json",
+            "passed": true
+        },
+        {
+            "check": "Saved refined image shape equivalence",
+            "passed": true
+        },
+        {
+            "check": "Saved refined image finite values",
+            "passed": true
+        },
+        {
+            "check": "Saved refined images exactly equal",
+            "passed": true
+        },
+        {
+            "check": "Saved absolute difference is zero",
+            "passed": true
+        },
+        {
+            "check": "Equivalence report is valid JSON object",
+            "passed": true
+        },
+        {
+            "check": "Default selection metric",
+            "passed": true
+        },
+        {
+            "check": "Provisional content weight",
+            "passed": true
+        },
+        {
+            "check": "Provisional style weight",
+            "passed": true
+        },
+        {
+            "check": "Provisional TV weight",
+            "passed": true
+        },
+        {
+            "check": "Default optimization steps",
+            "passed": true
+        },
+        {
+            "check": "Default L-BFGS maximum iterations",
+            "passed": true
+        }
+    ],
+    "research_use_only": true,
+    "limitations": [
+        "Loss weights are provisional.",
+        "Equivalence does not establish clinical validity.",
+        "Full GAN training remains incomplete.",
+        "Multi-class and multi-seed validation remains pending.",
+        "Reproducibility is environment-specific.",
+        "Saved artifact verification does not rerun NST."
+    ],
+    "next_stage": "Advanced Adaptive Multi-Image Aggregation",
+    "execution_time_seconds": 4.108984480999425
+}
